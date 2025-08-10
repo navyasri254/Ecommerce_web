@@ -1,0 +1,39 @@
+.dashboard-container {
+    padding: 20px;
+}
+
+.dashboard-nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.dashboard-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.dashboard-link:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.dashboard-link.active {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+.dashboard-content {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+

@@ -1,0 +1,67 @@
+/* Container for all product cards */
+.parent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Message for empty state */
+.no-data {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 22px;
+  color: #888;
+  padding: 40px 0;
+}
+
+/* Product card styling */
+.child {
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  text-align: center;
+  padding: 20px;
+  background-color: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+/* Hover effect for cards */
+.child:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* Image styling inside cards */
+.child img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+/* Product name styling */
+.child h2 {
+  font-size: 20px;
+  color: #333;
+  font-weight: 600;
+  margin: 8px 0 4px;
+}
+
+/* Product price styling */
+.child h3 {
+  font-size: 18px;
+  color: #007bff;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Make images responsive on small screens */
+@media screen and (max-width: 480px) {
+  .child img {
+    height: 140px;
+  }
+}
